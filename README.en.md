@@ -29,9 +29,9 @@ APIs, bots and dashboards that leave the drawing board and go live.
 
 </div>
 
-## Projects
+<h2 align="center">Projects</h2>
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -50,7 +50,7 @@ Username lookup across about 400 sites, with real progress, filters, CSV export,
 
 B2B SaaS that records when, where and at what mileage each suspension part was installed. Includes a Telegram-based logging experiment.
 
-Private repository (code on request)
+<sub><i>Private repository (code on request)</i></sub>
 
 </td>
 </tr>
@@ -100,15 +100,19 @@ Web app for exchange quotes using an external API.
 </tr>
 </table>
 
-## Activity
+<h2 align="center">Activity</h2>
 
 <img src="assets/github-stats.en.svg" alt="GitHub activity panel: commits, pull requests, public repositories, active days and weekly contributions over the last 12 months" width="100%" />
 
-## How I work
+<h2 align="center">How I work</h2>
+
+<div align="center">
 
 | Quality | Delivery | Documentation |
 |---|---|---|
 | I define test cases before validating an idea, like the 21 cases in the Axledger experiment | I ship working, deployed demos so reviewers can try them | I record architecture decisions (ADRs) and write READMEs that explain the project |
+
+</div>
 
 <h2 align="center">Tech stack</h2>
 

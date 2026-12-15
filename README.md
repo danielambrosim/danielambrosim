@@ -29,9 +29,9 @@ APIs, bots e dashboards que saem do papel e ficam no ar.
 
 </div>
 
-## Projetos
+<h2 align="center">Projetos</h2>
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -50,7 +50,7 @@ Busca de usernames em cerca de 400 sites, com progresso real, filtros, CSV, limi
 
 SaaS B2B para registrar quando, onde e com que quilometragem cada peça de suspensão foi instalada. Inclui experimento de registro via Telegram.
 
-Repositório privado (código sob demanda)
+<sub><i>Repositório privado (código sob demanda)</i></sub>
 
 </td>
 </tr>
@@ -100,15 +100,19 @@ Aplicação web de cotações consumindo API externa.
 </tr>
 </table>
 
-## Atividade
+<h2 align="center">Atividade</h2>
 
 <img src="assets/github-stats.pt.svg" alt="Painel de atividade no GitHub: commits, pull requests, repositórios públicos, dias ativos e contribuições por semana nos últimos 12 meses" width="100%" />
 
-## Como eu trabalho
+<h2 align="center">Como eu trabalho</h2>
+
+<div align="center">
 
 | Qualidade | Entrega | Documentação |
 |---|---|---|
 | Defino casos de teste antes de validar uma ideia, como os 21 casos do experimento do Axledger | Publico demos funcionais, com deploy, para quem avalia poder testar | Registro decisões de arquitetura (ADRs) e escrevo READMEs que explicam o projeto |
+
+</div>
 
 <h2 align="center">Tecnologias</h2>
 
