@@ -6,6 +6,8 @@
 
 APIs, bots e dashboards que saem do papel e ficam no ar.
 
+<img src="https://readme-typing-svg.herokuapp.com/?color=00b4d8&size=24&center=true&vCenter=true&width=500&lines=Desenvolvedor+Full+Stack;Brasil+%F0%9F%87%A7%F0%9F%87%B7;Sempre+aprendendo+coisas+novas" alt="Desenvolvedor Full Stack, Brasil, sempre aprendendo coisas novas" />
+
 ![Status](https://img.shields.io/badge/status-aberto_a_oportunidades-2ea043?style=flat-square)
 ![Local](https://img.shields.io/badge/local-Brasil-0d1117?style=flat-square)
 ![Modelo](https://img.shields.io/badge/modelo-remoto_ou_h%C3%ADbrido-0d1117?style=flat-square)
@@ -15,6 +17,15 @@ APIs, bots e dashboards que saem do papel e ficam no ar.
 [Portfólio](https://danielambrosim.github.io/meu-portfolio/) · [LinkedIn](https://www.linkedin.com/in/daniel-ambrosim-colodete)
 
 </div>
+
+## Sobre mim
+
+| | |
+|---|---|
+| **Atualmente** | Trabalhando com APIs e bots, e ensinando informática |
+| **Aprendendo** | TypeScript, Node.js e Python |
+| **Quero colaborar** | Projetos open source em JavaScript, Python e bots |
+| **Fora do código** | Música, jogos e animações |
 
 ## Projetos
 

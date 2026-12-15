@@ -6,6 +6,8 @@
 
 APIs, bots and dashboards that leave the drawing board and go live.
 
+<img src="https://readme-typing-svg.herokuapp.com/?color=00b4d8&size=24&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Brazil+%F0%9F%87%A7%F0%9F%87%B7;Always+learning+new+things" alt="Full Stack Developer, Brazil, always learning new things" />
+
 ![Status](https://img.shields.io/badge/status-open_to_work-2ea043?style=flat-square)
 ![Location](https://img.shields.io/badge/location-Brazil-0d1117?style=flat-square)
 ![Mode](https://img.shields.io/badge/mode-remote_or_hybrid-0d1117?style=flat-square)
@@ -15,6 +17,15 @@ APIs, bots and dashboards that leave the drawing board and go live.
 [Portfolio](https://danielambrosim.github.io/meu-portfolio/) · [LinkedIn](https://www.linkedin.com/in/daniel-ambrosim-colodete)
 
 </div>
+
+## About me
+
+| | |
+|---|---|
+| **Currently** | Working with APIs and bots, and teaching computer science |
+| **Learning** | TypeScript, Node.js and Python |
+| **Looking to collaborate** | Open source projects in JavaScript, Python and bots |
+| **Outside of code** | Music, games and animations |
 
 ## Projects
 
