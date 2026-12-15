@@ -141,3 +141,18 @@ Web app for exchange quotes using an external API.
 <br /><br />
 
 </div>
+
+<h2 align="center">Contact</h2>
+
+<div align="center">
+
+Let's talk. Pick the channel you prefer.
+
+<a href="https://www.linkedin.com/in/daniel-ambrosim-colodete"><img src="https://img.shields.io/badge/LinkedIn-0d1526?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" height="42" alt="LinkedIn" /></a>
+<a href="mailto:dambrosimcolodete@gmail.com"><img src="https://img.shields.io/badge/Email-0d1526?style=for-the-badge&logo=gmail&logoColor=2dd4bf" height="42" alt="Email" /></a>
+<a href="https://github.com/danielambrosim"><img src="https://img.shields.io/badge/GitHub-0d1526?style=for-the-badge&logo=github&logoColor=2dd4bf" height="42" alt="GitHub" /></a>
+<a href="https://danielambrosim.github.io/meu-portfolio/"><img src="https://img.shields.io/badge/Portfolio-0d1526?style=for-the-badge&logo=githubpages&logoColor=2dd4bf" height="42" alt="Portfolio" /></a>
+
+<sub>dambrosimcolodete@gmail.com</sub>
+
+</div>
