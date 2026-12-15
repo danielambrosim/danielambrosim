@@ -127,29 +127,29 @@ Aplicação web de cotações consumindo API externa.
 <tr>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-backend.svg" width="200" alt="Backend" /><br /><br />
-<img src="https://img.shields.io/badge/Node.js-0d1526?style=for-the-badge&logo=nodedotjs&logoColor=2dd4bf" height="34" alt="Node.js" />
-<img src="https://img.shields.io/badge/Python-0d1526?style=for-the-badge&logo=python&logoColor=2dd4bf" height="34" alt="Python" />
-<img src="https://img.shields.io/badge/Flask-0d1526?style=for-the-badge&logo=flask&logoColor=2dd4bf" height="34" alt="Flask" />
+<a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-0d1526?style=for-the-badge&logo=nodedotjs&logoColor=2dd4bf" height="34" alt="Node.js" /></a>
+<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-0d1526?style=for-the-badge&logo=python&logoColor=2dd4bf" height="34" alt="Python" /></a>
+<a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/Flask-0d1526?style=for-the-badge&logo=flask&logoColor=2dd4bf" height="34" alt="Flask" /></a>
 </td>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-frontend.svg" width="200" alt="Frontend" /><br /><br />
-<img src="https://img.shields.io/badge/TypeScript-0d1526?style=for-the-badge&logo=typescript&logoColor=2dd4bf" height="34" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-0d1526?style=for-the-badge&logo=javascript&logoColor=2dd4bf" height="34" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML5-0d1526?style=for-the-badge&logo=html5&logoColor=2dd4bf" height="34" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0d1526?style=for-the-badge&logo=css&logoColor=2dd4bf" height="34" alt="CSS3" />
+<a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-0d1526?style=for-the-badge&logo=typescript&logoColor=2dd4bf" height="34" alt="TypeScript" /></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-0d1526?style=for-the-badge&logo=javascript&logoColor=2dd4bf" height="34" alt="JavaScript" /></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-0d1526?style=for-the-badge&logo=html5&logoColor=2dd4bf" height="34" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-0d1526?style=for-the-badge&logo=css&logoColor=2dd4bf" height="34" alt="CSS3" /></a>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-data.svg" width="200" alt="Data" /><br /><br />
-<img src="https://img.shields.io/badge/PostgreSQL-0d1526?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" height="34" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/SQLite-0d1526?style=for-the-badge&logo=sqlite&logoColor=2dd4bf" height="34" alt="SQLite" />
+<a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-0d1526?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" height="34" alt="PostgreSQL" /></a>
+<a href="https://www.sqlite.org"><img src="https://img.shields.io/badge/SQLite-0d1526?style=for-the-badge&logo=sqlite&logoColor=2dd4bf" height="34" alt="SQLite" /></a>
 </td>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-deploy.svg" width="200" alt="Deploy" /><br /><br />
-<img src="https://img.shields.io/badge/Vercel-0d1526?style=for-the-badge&logo=vercel&logoColor=2dd4bf" height="34" alt="Vercel" />
-<img src="https://img.shields.io/badge/Docker-0d1526?style=for-the-badge&logo=docker&logoColor=2dd4bf" height="34" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-0d1526?style=for-the-badge&logo=git&logoColor=2dd4bf" height="34" alt="Git" />
+<a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-0d1526?style=for-the-badge&logo=vercel&logoColor=2dd4bf" height="34" alt="Vercel" /></a>
+<a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-0d1526?style=for-the-badge&logo=docker&logoColor=2dd4bf" height="34" alt="Docker" /></a>
+<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-0d1526?style=for-the-badge&logo=git&logoColor=2dd4bf" height="34" alt="Git" /></a>
 </td>
 </tr>
 </table>
@@ -296,29 +296,29 @@ Web app for exchange quotes using an external API.
 <tr>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-backend.svg" width="200" alt="Backend" /><br /><br />
-<img src="https://img.shields.io/badge/Node.js-0d1526?style=for-the-badge&logo=nodedotjs&logoColor=2dd4bf" height="34" alt="Node.js" />
-<img src="https://img.shields.io/badge/Python-0d1526?style=for-the-badge&logo=python&logoColor=2dd4bf" height="34" alt="Python" />
-<img src="https://img.shields.io/badge/Flask-0d1526?style=for-the-badge&logo=flask&logoColor=2dd4bf" height="34" alt="Flask" />
+<a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-0d1526?style=for-the-badge&logo=nodedotjs&logoColor=2dd4bf" height="34" alt="Node.js" /></a>
+<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-0d1526?style=for-the-badge&logo=python&logoColor=2dd4bf" height="34" alt="Python" /></a>
+<a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/Flask-0d1526?style=for-the-badge&logo=flask&logoColor=2dd4bf" height="34" alt="Flask" /></a>
 </td>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-frontend.svg" width="200" alt="Frontend" /><br /><br />
-<img src="https://img.shields.io/badge/TypeScript-0d1526?style=for-the-badge&logo=typescript&logoColor=2dd4bf" height="34" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-0d1526?style=for-the-badge&logo=javascript&logoColor=2dd4bf" height="34" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML5-0d1526?style=for-the-badge&logo=html5&logoColor=2dd4bf" height="34" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0d1526?style=for-the-badge&logo=css&logoColor=2dd4bf" height="34" alt="CSS3" />
+<a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-0d1526?style=for-the-badge&logo=typescript&logoColor=2dd4bf" height="34" alt="TypeScript" /></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-0d1526?style=for-the-badge&logo=javascript&logoColor=2dd4bf" height="34" alt="JavaScript" /></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-0d1526?style=for-the-badge&logo=html5&logoColor=2dd4bf" height="34" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-0d1526?style=for-the-badge&logo=css&logoColor=2dd4bf" height="34" alt="CSS3" /></a>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-data.svg" width="200" alt="Data" /><br /><br />
-<img src="https://img.shields.io/badge/PostgreSQL-0d1526?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" height="34" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/SQLite-0d1526?style=for-the-badge&logo=sqlite&logoColor=2dd4bf" height="34" alt="SQLite" />
+<a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-0d1526?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" height="34" alt="PostgreSQL" /></a>
+<a href="https://www.sqlite.org"><img src="https://img.shields.io/badge/SQLite-0d1526?style=for-the-badge&logo=sqlite&logoColor=2dd4bf" height="34" alt="SQLite" /></a>
 </td>
 <td align="center" valign="top" width="50%">
 <img src="assets/stack-deploy.svg" width="200" alt="Deploy" /><br /><br />
-<img src="https://img.shields.io/badge/Vercel-0d1526?style=for-the-badge&logo=vercel&logoColor=2dd4bf" height="34" alt="Vercel" />
-<img src="https://img.shields.io/badge/Docker-0d1526?style=for-the-badge&logo=docker&logoColor=2dd4bf" height="34" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-0d1526?style=for-the-badge&logo=git&logoColor=2dd4bf" height="34" alt="Git" />
+<a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-0d1526?style=for-the-badge&logo=vercel&logoColor=2dd4bf" height="34" alt="Vercel" /></a>
+<a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-0d1526?style=for-the-badge&logo=docker&logoColor=2dd4bf" height="34" alt="Docker" /></a>
+<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-0d1526?style=for-the-badge&logo=git&logoColor=2dd4bf" height="34" alt="Git" /></a>
 </td>
 </tr>
 </table>
