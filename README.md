@@ -18,7 +18,9 @@ APIs, bots e dashboards que saem do papel e ficam no ar.
 
 </div>
 
-## Sobre mim
+<h2 align="center">Sobre mim</h2>
+
+<div align="center">
 
 | | |
 |---|---|
@@ -26,6 +28,8 @@ APIs, bots e dashboards que saem do papel e ficam no ar.
 | **Aprendendo** | TypeScript, Node.js e Python |
 | **Quero colaborar** | Projetos open source em JavaScript, Python e bots |
 | **Fora do código** | Música, jogos e animações |
+
+</div>
 
 ## Projetos
 

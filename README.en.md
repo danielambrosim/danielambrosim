@@ -18,7 +18,9 @@ APIs, bots and dashboards that leave the drawing board and go live.
 
 </div>
 
-## About me
+<h2 align="center">About me</h2>
+
+<div align="center">
 
 | | |
 |---|---|
@@ -26,6 +28,8 @@ APIs, bots and dashboards that leave the drawing board and go live.
 | **Learning** | TypeScript, Node.js and Python |
 | **Looking to collaborate** | Open source projects in JavaScript, Python and bots |
 | **Outside of code** | Music, games and animations |
+
+</div>
 
 ## Projects
 
