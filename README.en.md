@@ -148,7 +148,7 @@ Web app for exchange quotes using an external API.
 
 Let's talk. Pick the channel you prefer.
 
-<a href="https://www.linkedin.com/in/daniel-ambrosim-colodete"><img src="https://img.shields.io/badge/LinkedIn-0d1526?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" height="42" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/daniel-ambrosim-colodete"><img src="https://img.shields.io/badge/LinkedIn-0d1526?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzJkZDRiZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyeiIvPjwvc3ZnPg==" height="42" alt="LinkedIn" /></a>
 <a href="mailto:dambrosimcolodete@gmail.com"><img src="https://img.shields.io/badge/Email-0d1526?style=for-the-badge&logo=gmail&logoColor=2dd4bf" height="42" alt="Email" /></a>
 <a href="https://github.com/danielambrosim"><img src="https://img.shields.io/badge/GitHub-0d1526?style=for-the-badge&logo=github&logoColor=2dd4bf" height="42" alt="GitHub" /></a>
 <a href="https://danielambrosim.github.io/meu-portfolio/"><img src="https://img.shields.io/badge/Portfolio-0d1526?style=for-the-badge&logo=githubpages&logoColor=2dd4bf" height="42" alt="Portfolio" /></a>
