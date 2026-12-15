@@ -112,11 +112,28 @@ Aplicação web de cotações consumindo API externa.
 
 <div align="center">
 
-| Área | Ferramentas |
-|---|---|
-| Backend | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
-| Frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| Dados | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
-| Deploy | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+<sub><b>BACKEND</b></sub><br />
+<img src="https://img.shields.io/badge/Node.js-0d1526?style=for-the-badge&logo=nodedotjs&logoColor=2dd4bf" alt="Node.js" />
+<img src="https://img.shields.io/badge/Python-0d1526?style=for-the-badge&logo=python&logoColor=2dd4bf" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-0d1526?style=for-the-badge&logo=flask&logoColor=2dd4bf" alt="Flask" />
+<br /><br />
+
+<sub><b>FRONTEND</b></sub><br />
+<img src="https://img.shields.io/badge/TypeScript-0d1526?style=for-the-badge&logo=typescript&logoColor=2dd4bf" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-0d1526?style=for-the-badge&logo=javascript&logoColor=2dd4bf" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-0d1526?style=for-the-badge&logo=html5&logoColor=2dd4bf" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-0d1526?style=for-the-badge&logo=css&logoColor=2dd4bf" alt="CSS3" />
+<br /><br />
+
+<sub><b>DADOS</b></sub><br />
+<img src="https://img.shields.io/badge/PostgreSQL-0d1526?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SQLite-0d1526?style=for-the-badge&logo=sqlite&logoColor=2dd4bf" alt="SQLite" />
+<br /><br />
+
+<sub><b>DEPLOY</b></sub><br />
+<img src="https://img.shields.io/badge/Vercel-0d1526?style=for-the-badge&logo=vercel&logoColor=2dd4bf" alt="Vercel" />
+<img src="https://img.shields.io/badge/Docker-0d1526?style=for-the-badge&logo=docker&logoColor=2dd4bf" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-0d1526?style=for-the-badge&logo=git&logoColor=2dd4bf" alt="Git" />
+<br /><br />
 
 </div>
