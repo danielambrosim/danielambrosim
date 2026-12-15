@@ -14,8 +14,6 @@ APIs, bots and dashboards that leave the drawing board and go live.
 
 [Português](README.md) · **English**
 
-[Portfolio](https://danielambrosim.github.io/meu-portfolio/) · [LinkedIn](https://www.linkedin.com/in/daniel-ambrosim-colodete)
-
 </div>
 
 <h2 align="center">About me</h2>

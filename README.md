@@ -14,8 +14,6 @@ APIs, bots e dashboards que saem do papel e ficam no ar.
 
 **Português** · [English](README.en.md)
 
-[Portfólio](https://danielambrosim.github.io/meu-portfolio/) · [LinkedIn](https://www.linkedin.com/in/daniel-ambrosim-colodete)
-
 </div>
 
 <h2 align="center">Sobre mim</h2>
