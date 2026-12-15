@@ -1,0 +1,107 @@
+<div align="center">
+
+# Daniel Ambrosim
+
+### Full Stack Developer
+
+APIs, bots and dashboards that leave the drawing board and go live.
+
+![Status](https://img.shields.io/badge/status-open_to_work-2ea043?style=flat-square)
+![Location](https://img.shields.io/badge/location-Brazil-0d1117?style=flat-square)
+![Mode](https://img.shields.io/badge/mode-remote_or_hybrid-0d1117?style=flat-square)
+
+[Português](README.md) · **English**
+
+[Portfolio](https://danielambrosim.github.io/meu-portfolio/) · [LinkedIn](https://www.linkedin.com/in/daniel-ambrosim-colodete)
+
+</div>
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Flask Detective
+![demo](https://img.shields.io/badge/demo-live-2ea043?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+Username lookup across about 400 sites, with real progress, filters, CSV export, concurrent search limits and security headers.
+
+[Demo](https://flask-detective.vercel.app) · [Code](https://github.com/danielambrosim/flask-detective)
+
+</td>
+<td width="50%" valign="top">
+
+### Axledger
+![status](https://img.shields.io/badge/status-MVP_in_development-d29922?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+B2B SaaS that records when, where and at what mileage each suspension part was installed. Includes a Telegram-based logging experiment.
+
+Private repository (code on request)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Zelo
+![status](https://img.shields.io/badge/status-prototype-d29922?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+Wellness assistant with an original character. Detects the face through the webcam, talks in Brazilian Portuguese and processes everything locally.
+
+[Code](https://github.com/danielambrosim/Piro_App)
+
+</td>
+<td width="50%" valign="top">
+
+### IoT Cloud Dashboard
+![demo](https://img.shields.io/badge/demo-live-2ea043?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+Interactive dashboard with real temperature and humidity data (Open-Meteo), stored in SQLite and deployed to the cloud.
+
+[Demo](https://iot-cloud-dashboard-xzhqmqn8t8cgzxpsjqzyzr.streamlit.app/) · [Code](https://github.com/danielambrosim/iot-cloud-dashboard)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Real-time chat
+![demo](https://img.shields.io/badge/demo-live-2ea043?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+WebSocket chat app built as teaching material to show how messages travel between devices.
+
+[Demo](https://chat-app-lyart-seven-63.vercel.app) · [Code](https://github.com/danielambrosim/chat-app)
+
+</td>
+<td width="50%" valign="top">
+
+### Quotes App
+![demo](https://img.shields.io/badge/demo-live-2ea043?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+Web app for exchange quotes using an external API.
+
+[Demo](https://app-cotacao-gamma.vercel.app/) · [Code](https://github.com/danielambrosim/App_Cotacao)
+
+</td>
+</tr>
+</table>
+
+## Activity
+
+<img src="assets/github-stats.en.svg" alt="GitHub activity panel: commits, pull requests, public repositories, active days and weekly contributions over the last 12 months" width="100%" />
+
+## How I work
+
+| Quality | Delivery | Documentation |
+|---|---|---|
+| I define test cases before validating an idea, like the 21 cases in the Axledger experiment | I ship working, deployed demos so reviewers can try them | I record architecture decisions (ADRs) and write READMEs that explain the project |
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Backend | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
+| Frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| Data | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| Deploy | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |

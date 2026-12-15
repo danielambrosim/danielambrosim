@@ -1,143 +1,107 @@
 <div align="center">
-  <h1>👋 Olá, eu sou Daniel Ambrosim</h1>
- </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00b4d8&size=24&center=true&vCenter=true&width=500&lines=Desenvolvedor+Full+Stack;Brasil+🇧🇷;Sempre+aprendendo+coisas+novas" />
+# Daniel Ambrosim
+
+### Desenvolvedor Full Stack
+
+APIs, bots e dashboards que saem do papel e ficam no ar.
+
+![Status](https://img.shields.io/badge/status-aberto_a_oportunidades-2ea043?style=flat-square)
+![Local](https://img.shields.io/badge/local-Brasil-0d1117?style=flat-square)
+![Modelo](https://img.shields.io/badge/modelo-remoto_ou_h%C3%ADbrido-0d1117?style=flat-square)
+
+**Português** · [English](README.en.md)
+
+[Portfólio](https://danielambrosim.github.io/meu-portfolio/) · [LinkedIn](https://www.linkedin.com/in/daniel-ambrosim-colodete)
+
 </div>
 
----
+## Projetos
 
-### 🎯 Sobre mim
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
-  <table>
-    <tr>
-      <td>🔭</td>
-      <td><b>Atualmente trabalhando:</b> APIs, Bots simples e Educando</td>
-    </tr>
-    <tr>
-      <td>🌱</td>
-      <td><b>Aprendendo:</b> TypeScript, Node.js, Python e Tecnologias diversas </td>
-    </tr>
-    <tr>
-      <td>👯</td>
-      <td><b>Quero colaborar:</b> Projetos Open Source, Projetos JavaScript, Python e Bots</td>
-    </tr>
-    <tr>
-      <td>💬</td>
-      <td><b>Me pergunte sobre:</b> Música, Jogos e Animações</td>
-    </tr>
-    <tr>
-      <td>⚡</td>
-      <td><b>Curiosidade:</b> Amo música 🎶, jogos diversos 🎮 e café ☕</td>
-    </tr>
-  </table>
-</div>
+### Flask Detective
+![demo](https://img.shields.io/badge/demo-online-2ea043?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-<br />
+Busca de usernames em cerca de 400 sites, com progresso real, filtros, CSV, limite de buscas simultâneas e cabeçalhos de segurança.
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-</div>
+[Demo](https://flask-detective.vercel.app) · [Código](https://github.com/danielambrosim/flask-detective)
 
----
+</td>
+<td width="50%" valign="top">
 
-### 🛠️ Tecnologias
+### Axledger
+![status](https://img.shields.io/badge/status-MVP_em_desenvolvimento-d29922?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,python,html,css,postgresql,mongodb,git&perline=5" />
-</div>
+SaaS B2B para registrar quando, onde e com que quilometragem cada peça de suspensão foi instalada. Inclui experimento de registro via Telegram.
 
----
+Repositório privado (código sob demanda)
 
-### 📊 Estatísticas
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=danielambrosim&show_icons=true&theme=dark&bg_color=0d1117&hide_border=true&title_color=9b59b6&icon_color=9b59b6&text_color=c9d1d9" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danielambrosim&layout=compact&theme=dark&bg_color=0d1117&hide_border=true&title_color=9b59b6&text_color=c9d1d9" />
-</div>
+### Zelo
+![status](https://img.shields.io/badge/status-prot%C3%B3tipo-d29922?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=danielambrosim&theme=dark&background=0d1117&hide_border=true&stroke=9b59b6&ring=9b59b6&fire=9b59b6&currStreakNum=c9d1d9&sideLabels=9b59b6&currStreakLabel=9b59b6" />
-</div>
+Assistente de bem-estar com personagem original. Detecta o rosto pela webcam, conversa em PT-BR e processa tudo localmente.
 
----
+[Código](https://github.com/danielambrosim/Piro_App)
 
-### 🚀 Meus Projetos
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <br />
-        <strong>🎴 Deck Finder Bot</strong>
-        <br /><br />
-        <sub>Bot do Telegram para encontrar decks de cartas</sub>
-        <br /><br />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Telegraf-32B99A?style=flat-square&logo=telegram&logoColor=white" />
-        <img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white" />
-        <br /><br />
-        <a href="https://github.com/danielambrosim/Deck-Finder-Bot">
-          <img src="https://img.shields.io/badge/▶_Ver_Projeto-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <br />
-        <strong>💰 Crypto Wallet API</strong>
-        <br /><br />
-        <sub>API para gerenciar carteiras de criptomoedas</sub>
-        <br /><br />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <br /><br />
-        <a href="https://github.com/danielambrosim/crypto-wallet-api">
-          <img src="https://img.shields.io/badge/▶_Ver_Projeto-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <br />
-        <strong>📈 App Cotação</strong>
-        <br /><br />
-        <sub>App de cotações em tempo real</sub>
-        <br /><br />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/API-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-        <br /><br />
-        <a href="https://github.com/danielambrosim/App_Cotacao">
-          <img src="https://img.shields.io/badge/▶_Ver_Projeto-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+### IoT Cloud Dashboard
+![demo](https://img.shields.io/badge/demo-online-2ea043?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
----
+Painel interativo com dados reais de temperatura e umidade (Open-Meteo), armazenados em SQLite e publicados na nuvem.
 
-### 📫 Onde me encontrar
+[Demo](https://iot-cloud-dashboard-xzhqmqn8t8cgzxpsjqzyzr.streamlit.app/) · [Código](https://github.com/danielambrosim/iot-cloud-dashboard)
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/daniel-ambrosim-colodete">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:dambrosimcolodete@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/danielambrosim">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### Chat em tempo real
+![demo](https://img.shields.io/badge/demo-online-2ea043?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=danielambrosim&color=00b4d8&style=flat&label=Visitantes" />
-</div>
+Aplicativo de chat com WebSocket, criado como material didático para mostrar como mensagens trafegam entre dispositivos.
 
-<div align="center">
-  <br />
-  <i>⭐ Se gostou do meu trabalho, considere dar uma estrela nos repositórios!</i>
-</div>
+[Demo](https://chat-app-lyart-seven-63.vercel.app) · [Código](https://github.com/danielambrosim/chat-app)
+
+</td>
+<td width="50%" valign="top">
+
+### App Cotação
+![demo](https://img.shields.io/badge/demo-online-2ea043?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+Aplicação web de cotações consumindo API externa.
+
+[Demo](https://app-cotacao-gamma.vercel.app/) · [Código](https://github.com/danielambrosim/App_Cotacao)
+
+</td>
+</tr>
+</table>
+
+## Atividade
+
+<img src="assets/github-stats.pt.svg" alt="Painel de atividade no GitHub: commits, pull requests, repositórios públicos, dias ativos e contribuições por semana nos últimos 12 meses" width="100%" />
+
+## Como eu trabalho
+
+| Qualidade | Entrega | Documentação |
+|---|---|---|
+| Defino casos de teste antes de validar uma ideia, como os 21 casos do experimento do Axledger | Publico demos funcionais, com deploy, para quem avalia poder testar | Registro decisões de arquitetura (ADRs) e escrevo READMEs que explicam o projeto |
+
+## Tecnologias
+
+| Área | Ferramentas |
+|---|---|
+| Backend | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
+| Frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| Dados | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| Deploy | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
